@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/index.css">
+  <script src="js/index.js"></script>
+  <title>html Crypto Earn</title>
+</head>
+<body>
+	<h1>html Crypto Earn</h1>
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+  <title>Mobile Crypto DApp</title>
+  <script src="https://cdn.jsdelivr.net/npm/ethers/dist/ethers.min.js"></script>
+</head>
+<body>
+
+<h2>Connect Wallet (BNB)</h2>
+<button onclick="connectWallet()">Connect Trust Wallet</button>
+<p id="wallet"></p>
+
+<h3>Deposit Crypto</h3>
+<select id="coin">
+  <option value="bitcoin">BTC</option>
+  <option value="ethereum">ETH</option>
+  <option value="binancecoin">BNB</option>
+</select>
+<input type="number" id="amount" placeholder="Amount">
+<input type="text" id="tx" placeholder="Transaction Hash">
+<button onclick="getPrice()">Check USD Value</button>
+<p id="price"></p>
+
+<script src="firebase.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
